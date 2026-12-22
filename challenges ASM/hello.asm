@@ -1,4 +1,4 @@
-; x86-64 Assembly (Linus)
+; x86-64 Assembly (Linux)
 
 section . data
   msg db "Hello, World!", 10
